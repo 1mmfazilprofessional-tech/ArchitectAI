@@ -8,20 +8,32 @@ exports.analyzeProject = (req, res) => {
   res.json({
     success: true,
 
-    projectIdea,
+    projectName: projectIdea,
 
     scores,
 
-    recommendations: [
-      "React Frontend",
-      "Node Backend",
-      "PostgreSQL Database",
-      "JWT Authentication",
-      "Role Based Access",
+    estimatedTimeline: "3 Months",
+
+    teamSize: "4 Developers",
+
+    recommendedStack: ["React", "Node.js", "Express", "PostgreSQL"],
+
+    modules: [
+      "Authentication",
+      "User Management",
+      "Dashboard",
+      "Reports",
+      "Analytics",
+    ],
+
+    risks: [
+      "High User Traffic",
+      "Security Requirements",
+      "Scalability Planning",
     ],
 
     architecture: [
-      "Client Layer",
+      "Frontend Layer",
       "API Layer",
       "Business Layer",
       "Database Layer",
