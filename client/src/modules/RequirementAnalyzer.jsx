@@ -7,6 +7,11 @@ function RequirementAnalyzer() {
   const [loading, setLoading] = useState(false);
 
   const handleAnalyze = async () => {
+    if (!projectIdea.trim()) {
+      alert("Please enter a project idea");
+      return;
+    }
+
     setLoading(true);
 
     const result = await analyzeProject(projectIdea);
@@ -17,8 +22,8 @@ function RequirementAnalyzer() {
   };
 
   return (
-    <div className="container">
-      <h1>ArchitectAI Requirement Analyzer</h1>
+    <div className="report-card">
+      <h2>Requirement Analyzer</h2>
 
       <textarea
         rows="8"
@@ -32,11 +37,11 @@ function RequirementAnalyzer() {
 
       <button onClick={handleAnalyze}>Analyze Project</button>
 
-      {loading && <h2>Analyzing Project...</h2>}
+      {loading && <h3>Analyzing...</h3>}
 
       {report && (
-        <div className="report-card">
-          <h2>Analysis Report</h2>
+        <div>
+          <h3>Analysis Result</h3>
 
           <pre>{JSON.stringify(report, null, 2)}</pre>
         </div>

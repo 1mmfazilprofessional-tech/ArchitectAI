@@ -1,8 +1,6 @@
-const API_URL = "http://localhost:5000/api/analyze";
-
-export const analyzeProject = async (projectIdea) => {
+export async function analyzeProject(projectIdea) {
   try {
-    const response = await fetch(API_URL, {
+    const response = await fetch("http://localhost:5000/api/analyze", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -18,9 +16,6 @@ export const analyzeProject = async (projectIdea) => {
   } catch (error) {
     console.error(error);
 
-    return {
-      success: false,
-      message: "Server Connection Failed",
-    };
+    return null;
   }
-};
+}
