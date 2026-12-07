@@ -38,6 +38,12 @@ function RequirementAnalyzer() {
           </p>
 
           <p>
+            <strong>Executive Summary:</strong>
+          </p>
+
+          <p>{report.executiveSummary}</p>
+
+          <p>
             <strong>Timeline:</strong> {report.estimatedTimeline}
           </p>
 
@@ -109,6 +115,14 @@ function RequirementAnalyzer() {
 
           <ul>
             {report.deliverables.map((item, index) => (
+              <li key={index}>{item}</li>
+            ))}
+          </ul>
+
+          <h3>Architecture Plan</h3>
+
+          <ul>
+            {report.architecture.map((item, index) => (
               <li key={index}>{item}</li>
             ))}
           </ul>
