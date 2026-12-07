@@ -1,3 +1,4 @@
+import ProjectHistory from "../components/ProjectHistory";
 import WelcomeBanner from "../components/WelcomeBanner";
 import Sidebar from "../components/Sidebar";
 import TopNavbar from "../components/TopNavbar";
@@ -26,6 +27,8 @@ function DashboardPage() {
         <WelcomeBanner />
 
         <ProjectScoreDashboard />
+
+        <ProjectHistory />
 
         <RequirementAnalyzer />
 
