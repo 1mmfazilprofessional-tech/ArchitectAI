@@ -1,41 +1,31 @@
 function DatabaseDesigner() {
   return (
     <div className="report-card">
-      <h2>Database Designer</h2>
+      <h2>🗄 Database Designer</h2>
 
-      <h3>Generated Tables</h3>
+      <div className="db-table">
+        <h3>Users</h3>
+        <p>id</p>
+        <p>name</p>
+        <p>email</p>
+        <p>password</p>
+      </div>
 
-      <pre>
-        {`
-Users
------
-id
-name
-email
-password
+      <div className="db-table">
+        <h3>Projects</h3>
+        <p>id</p>
+        <p>title</p>
+        <p>description</p>
+        <p>user_id</p>
+      </div>
 
-Projects
---------
-id
-title
-description
-user_id
-
-AnalysisReports
----------------
-id
-project_id
-score
-result
-`}
-      </pre>
-
-      <h3>Relationships</h3>
-
-      <ul>
-        <li>One User → Many Projects</li>
-        <li>One Project → Many Reports</li>
-      </ul>
+      <div className="db-table">
+        <h3>Reports</h3>
+        <p>id</p>
+        <p>project_id</p>
+        <p>score</p>
+        <p>result</p>
+      </div>
     </div>
   );
 }

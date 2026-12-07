@@ -1,34 +1,33 @@
 function ArchitectureGenerator() {
   return (
     <div className="report-card">
-      <h2>Architecture Generator</h2>
+      <h2>🏗 Architecture Generator</h2>
 
-      <h3>System Architecture</h3>
+      <div className="architecture-box">
+        <div className="architecture-step">Frontend Layer (React)</div>
 
-      <pre>
-        {`
-Frontend (React)
-     |
-     V
-API Gateway
-     |
-     V
-Node.js Backend
-     |
-     V
-PostgreSQL Database
-`}
-      </pre>
+        <div className="arrow">↓</div>
 
-      <h3>Recommended Stack</h3>
+        <div className="architecture-step">API Gateway</div>
 
-      <ul>
-        <li>React</li>
-        <li>Node.js</li>
-        <li>Express</li>
-        <li>PostgreSQL</li>
-        <li>JWT Authentication</li>
-      </ul>
+        <div className="arrow">↓</div>
+
+        <div className="architecture-step">Business Logic Layer</div>
+
+        <div className="arrow">↓</div>
+
+        <div className="architecture-step">PostgreSQL Database</div>
+      </div>
+
+      <h3>Recommended Technologies</h3>
+
+      <div className="tech-stack">
+        <span>React</span>
+        <span>Node.js</span>
+        <span>Express</span>
+        <span>PostgreSQL</span>
+        <span>JWT</span>
+      </div>
     </div>
   );
 }
