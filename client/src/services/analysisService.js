@@ -14,8 +14,7 @@ export async function analyzeProject(projectIdea) {
 
     return data;
   } catch (error) {
-    console.error(error);
-
+    console.error("API Error:", error);
     return null;
   }
 }

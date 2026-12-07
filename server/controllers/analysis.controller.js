@@ -10,11 +10,15 @@ exports.analyzeProject = (req, res) => {
 
     projectName: projectIdea,
 
-    scores,
+    businessDomain: "Enterprise Software",
 
     estimatedTimeline: "3 Months",
 
     teamSize: "4 Developers",
+
+    budget: "$15,000 - $25,000",
+
+    scores,
 
     recommendedStack: ["React", "Node.js", "Express", "PostgreSQL"],
 
@@ -30,6 +34,13 @@ exports.analyzeProject = (req, res) => {
       "High User Traffic",
       "Security Requirements",
       "Scalability Planning",
+    ],
+
+    deliverables: [
+      "Frontend Application",
+      "Backend API",
+      "Database",
+      "Deployment Infrastructure",
     ],
 
     architecture: [

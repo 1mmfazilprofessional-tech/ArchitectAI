@@ -272,3 +272,25 @@ h3 {
 .welcome-banner p {
   color: #e2e8f0;
 }
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.score-card {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+
+.score-card h4 {
+  color: #94a3b8;
+}
+
+.score-card h2 {
+  color: #3b82f6;
+}
